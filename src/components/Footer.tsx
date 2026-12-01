@@ -23,14 +23,6 @@ export default function Footer() {
           loading="lazy"
           className="h-full w-full object-cover object-center transition-transform duration-1000 hover:scale-[1.02]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#071923]/95 via-[#071923]/35 to-[#071923]/5" />
-        <div className="absolute inset-x-6 bottom-7 mx-auto flex max-w-[960px] items-end justify-between gap-6 sm:bottom-10">
-          <div>
-            <div className="mb-2 font-mono text-[10px] uppercase tracking-[0.25em] text-[#f3c875]">Until next time</div>
-            <p className="max-w-[420px] font-serif text-[28px] leading-tight text-white sm:text-[38px]">A little corner on the Internet that speaks about me.</p>
-          </div>
-          <span className="hidden border border-white/30 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-white/80 sm:block">Hyderabad · India</span>
-        </div>
       </div>
 
       <div className="mx-auto max-w-[960px] px-6 pb-8 pt-10">
