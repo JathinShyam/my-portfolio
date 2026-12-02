@@ -14,7 +14,7 @@ export default function Home() {
   const experienceItems = content.resume.experience;
 
   return (
-    <div className="mx-auto max-w-[960px] px-6 pt-24 md:pt-[140px]">
+    <div className="mx-auto max-w-[960px] px-4 pt-24 sm:px-6 md:pt-[140px]">
       <div className="mx-auto max-w-[740px]">
         <Hero />
         <div className="hero-text mt-16" style={{ animationDelay: '80ms' }}>
